@@ -1,0 +1,16 @@
+name: crypto_learning
+default_branch: main
+branch_prefix: autocode/
+model: sonnet
+max_budget_usd: 2
+max_retries: 3
+rules_file: rules.md
+allowed_tools:
+  - Bash
+  - Read
+  - Write
+  - Edit
+  - Glob
+  - Grep
+test_command: pytest
+lint_command: ruff check .
